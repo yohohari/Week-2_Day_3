@@ -1,0 +1,5 @@
+Step 5: Write the feature usefulness conclusion (3 lines)
+
+1. days_since_last_purchase looks most useful because it has the strongest correlation with churned and directly measures purchase inactivity.
+2. signup_year also has noticeable correlation, but it may reflect the synthetic cohort pattern rather than general customer behavior.
+3. spend_per_visit and the other signup/log-spend features look less useful here because their correlations are much smaller.

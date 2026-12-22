@@ -1,0 +1,5 @@
+Pipeline CV accuracy: 0.85 +/- 0.01
+Each fold fitted preprocessing only on that fold's training data.
+Predictions for new rows: [0, 1, 0]
+Loaded pipeline predictions: [0, 1, 0]
+Polynomial Pipeline CV accuracy: 0.94 +/- 0.01

@@ -1,0 +1,7 @@
+feature,correlation_with_churned
+days_since_last_purchase,0.6390038958354487
+signup_year,-0.4073851814277475
+signup_month,-0.10646013517395304
+log_total_spend,0.08211731806336421
+signup_weekday,-0.06474005577272966
+spend_per_visit,0.021899059556613407
